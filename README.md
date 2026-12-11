@@ -118,11 +118,8 @@ All models were evaluated on the same 80/20 user-grouped split (`GroupShuffleSpl
 ### 5.1 Environment Setup
 
 1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-username/HerAI-1.git
-   cd HerAI-1
-   ```
-
+  git clone https://github.com/shreyakhurana744/Her-Well-AI.git
+cd Her-Well-AI
 2. **Create and activate a virtual environment (Python 3.9+):**
    ```powershell
    # Windows (PowerShell)
